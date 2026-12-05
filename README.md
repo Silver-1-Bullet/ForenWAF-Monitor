@@ -50,6 +50,7 @@ The script will prompt for:
 
 ## 🧠 Manual AI Trigger
 
+
 To manually run a Gemini AI report:
 
 ```bash
